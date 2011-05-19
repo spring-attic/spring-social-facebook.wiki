@@ -18,7 +18,7 @@ h1. Step-by-step (the short version)
 
 h1. Step-by-step (the long version)
 
-p. If you're new to git and GitHub, you may need to do some additional setup to get started. Here's the longer version of the instructions to help you get started with GitHub.
+p. If you're new to git and GitHub, you may need to do some additional setup to get started. Here's a more detailed version of the instructions to help you get started with GitHub.
 
 h2. Create an account on GitHub and setup your SSH public key
 
